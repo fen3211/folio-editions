@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Отсчёт — калькулятор дат и рабочих дней</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:,"><link href="style.css" rel="stylesheet"></head><body><main>
+<header><h1><svg viewBox="0 0 42 38" aria-hidden="true"><path fill="currentColor" d="M0 0H42L34 11H0ZM0 14H32L24 25H0ZM0 28H22L15 38H0Z"/></svg>Отсчёт</h1><span>Калькулятор дат<br>и рабочих дней</span><button id="now">Сегодня <time></time></button></header>
+<div class="layout"><section class="calendar-pane" aria-label="Интерактивный календарь">
+<div class="cal-nav"><h2 id="cal-month-title" aria-live="polite"></h2><button id="cal-prev" aria-label="Предыдущий месяц">←</button><button id="cal-next" aria-label="Следующий месяц">→</button></div>
+<nav id="months" aria-label="Месяц"></nav>
+<div class="cal-grid" id="cal-grid"></div>
+<div class="cal-hint"><span id="cal-selection-hint"></span><span class="legend-dot">Праздник РФ</span></div>
+</section>
+<section class="controls-pane" aria-label="Расчёт">
+<div class="mode-tabs" role="tablist" aria-label="Режим расчёта">
+        <button class="mode-tab active" id="tab-diff" role="tab" aria-selected="true">Разница дат</button>
+        <button class="mode-tab" id="tab-add" role="tab" aria-selected="false">Сдвиг даты</button>
+      </div>
+    
+<div id="pane-diff" style="display: flex; flex-direction: column; gap: 14px;">
+          <div class="field-block">
+            <label class="field-label" for="start-date">Начало</label>
+            <div class="split-input">
+              <input type="date" class="split-left" id="start-date" />
+              <span class="split-right" id="start-meta">—</span>
+            </div>
+          </div>
+
+          <div class="field-block">
+            <label class="field-label" for="end-date">Окончание</label>
+            <div class="split-input">
+              <input type="date" class="split-left" id="end-date" />
+              <span class="split-right" id="end-meta">—</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODE 2: Add / Subtract -->
+        <div id="pane-add" class="hidden" style="display: flex; flex-direction: column; gap: 14px;">
+          <div class="field-block">
+            <label class="field-label" for="base-date">Исходная дата</label>
+            <div class="split-input">
+              <input type="date" class="split-left" id="base-date" />
+              <span class="split-right" id="base-meta">—</span>
+            </div>
+          </div>
+
+          <div class="field-block">
+            <label class="field-label" for="add-amount">Смещение</label>
+            <div class="offset-row">
+              <div class="op-toggle">
+                <button type="button" class="op-btn active" id="op-plus" title="Прибавить">+</button>
+                <button type="button" class="op-btn" id="op-minus" title="Вычесть">−</button>
+              </div>
+              <input type="number" class="offset-num" id="add-amount" value="14" min="0" max="36500" />
+              <select class="offset-unit" id="add-unit" aria-label="Единица измерения">
+                <option value="days">Календарные дн.</option>
+                <option value="workdays">Рабочие дн. РФ</option>
+                <option value="weeks">Недели</option>
+                <option value="months">Месяцы</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        
+<div class="toggles-stack">
+          <label class="toggle-item">
+            <span class="toggle-label">Учитывать праздники РФ</span>
+            <input type="checkbox" id="opt-holidays" checked />
+            <span class="switch-pill"></span>
+          </label>
+          <label class="toggle-item" id="row-inclusive">
+            <span class="toggle-label">Включить последний день</span>
+            <input type="checkbox" id="opt-inclusive" />
+            <span class="switch-pill"></span>
+          </label>
+        </div>
+
+        
+<aside class="ticket" aria-live="polite"><div class="ticket-head"><span>Итог</span><span id="res-badge"></span></div>
+<div id="res-main"></div>
+<div id="res-metrics"><span>Рабочих<strong id="m-work"></strong></span><span>Выходных<strong id="m-wknd"></strong></span><span>Праздников<strong id="m-hol"></strong></span><span>Часов<strong id="m-hrs"></strong></span></div></aside>
+<div id="footer-summary"></div>
+<div class="footer-actions"><button id="btn-reset">Сбросить</button><button id="btn-copy">Копировать</button></div>
+<textarea hidden id="manual" readonly aria-label="Скопируй результат вручную"></textarea>
+</section></div>
+<footer><span>Быстрый расчёт</span><div class="presets-row">
+            <button type="button" class="preset-pill" data-preset="workdays-month">Рабочие дни месяца</button>
+            <button type="button" class="preset-pill" data-preset="plus-14">+14 дн.</button>
+            <button type="button" class="preset-pill" data-preset="plus-30">+30 дн.</button>
+            <button type="button" class="preset-pill" data-preset="plus-90">+90 дн.</button>
+            <button type="button" class="preset-pill" data-preset="new-year">До Нового года</button>
+          </div>
+
+        </footer>
+<small>Пятидневная неделя. Учитываются фиксированные праздники РФ без переносов выходных. Праздник может совпадать с выходным.</small>
+</main><script src="app.js"></script></body></html>
