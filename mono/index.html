@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MONOLITH LAB — S1</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:,"><link href="style.css" rel="stylesheet"></head><body><header><div class="wordmark"><svg viewBox="0 0 46 36" aria-hidden="true"><path fill="currentColor" d="M0 36V0H12V36ZM16 36V0H28V36ZM32 36V0H44V36Z"/></svg>MONOLITH<sup>®</sup></div><nav><a href="#data">Замеры</a><a href="#synth">Модуль</a><button data-visit>Шоурум</button></nav><button id="basket">Корзина (<span id="count">0</span>)</button></header>
+<main>
+<div class="stage"><div class="scene"><div class="identifier" aria-hidden="true">S1</div>
+<div id="display"><img src="speaker.webp" width="1200" height="896" alt="Студийный монитор S1, натуральный алюминий"><canvas tabindex="0" role="img" aria-label="Монитор S1 в 3D. Поверни перетаскиванием или стрелками."></canvas>
+<div class="views"><button data-turn=".53">¾</button><button data-turn="0">Фронт</button><button data-turn="3.14159">Входы</button></div></div>
+<div class="stamp">SERIES S <br> REV. 04</div>
+<span class="hint">↔ Вращай модель</span></div>
+<section class="order"><div><span class="index">01 / Активная пара</span><h1>MONOLITH S1</h1>
+<p>Монитор ближнего поля. Фрезерованный корпус из алюминия 6061, раздельное усиление класса AB и фазовая коррекция.</p></div>
+<div class="spec"><div><b>38—26 000</b> Гц</div><div><b>2 × 180</b> Вт</div><div><b>8,4</b> кг</div></div>
+<fieldset><legend>Отделка корпуса</legend><label><input type="radio" name="finish" value="0" checked><i></i>Натуральный алюминий</label><label><input type="radio" name="finish" value="1"><i></i>Анодированный графит</label></fieldset>
+<div class="purchase"><div><strong>148 000 ₽</strong><span>За пару</span></div>
+<button data-product="s1">Добавить в корзину <span>＋</span></button><button data-visit>Прослушать в шоуруме ↗</button></div></section></div>
+<section id="data"><div><span class="index">02 / Замеры</span><h2>Профиль S1</h2>
+<dl><div><dt>Усилитель</dt><dd>Bi-Amp, класс AB</dd></div><div><dt>Входы</dt><dd>XLR / TRS / AES3</dd></div><div><dt>Высота</dt><dd>318 мм</dd></div><div><dt>Масса блока</dt><dd>8,4 кг</dd></div></dl></div>
+<figure><img src="speaker.webp" alt="Студийный кадр S1" loading="lazy"><figcaption>АЧХ · 20 Гц — 20 кГц <span>±1,5 дБ</span></figcaption><svg width="100%" height="58" viewBox="0 0 700 58" fill="none">
+              <line x1="0" y1="29" x2="700" y2="29" stroke="#C5C9D0" stroke-dasharray="4 4"/>
+              <path d="M 10 48 C 45 30, 80 28, 140 28 L 560 28 C 615 28, 650 31, 690 38" stroke="#111315" stroke-width="2.2"/>
+              <circle cx="350" cy="28" r="4" fill="#E84A1B"/>
+            </svg><small>Иллюстрация из концепта. Не лабораторный протокол.</small></figure></section>
+<section id="synth"><img loading="lazy" src="synth.webp" alt="Модульная студия с синтезатором"><div><span class="index">03 / Модуль</span><h2>MONOLITH<br>SYNTH</h2><p>64 000 ₽</p><button data-product="synth">Добавить модуль <span>＋</span></button></div></section>
+</main><footer><span>Санкт-Петербург</span><span>5 лет гарантии</span><span>Кейс Pelican</span><span>14 дней на тест</span></footer>
+<dialog id="cart" aria-labelledby="cartTitle"><button class="close" aria-label="Закрыть">×</button><h2 id="cartTitle">Корзина</h2><div id="items"></div><p id="total"></p><button id="download">Скачать состав заказа ↓</button><small>Демо без оплаты и передачи данных.</small></dialog>
+<dialog id="visit" aria-labelledby="visitTitle"><button class="close" aria-label="Закрыть">×</button><h2 id="visitTitle">Шоурум</h2><p>Санкт-Петербург · демопрослушивание</p><form><label>Дата<input type="date" required></label><label>Время<select><option>12:00</option><option>15:00</option><option>18:00</option></select></label><button>Выбрать время</button></form><p role="status"></p></dialog><script src="app.js"></script></body></html>
