@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="896" viewBox="0 0 1200 896" fill="none" stroke="#31332b" stroke-width="1.4" stroke-linejoin="round">
+<defs>
+<pattern id="grid" patternUnits="userSpaceOnUse" width="24" height="24"><path d="M24 0H0V24" stroke="#52684b" stroke-width=".32"/></pattern>
+<pattern id="cedar" patternUnits="userSpaceOnUse" width="7" height="50"><rect width="7" height="50" fill="#ece6d8" stroke="none"/><path d="M1 0V50" stroke-width=".65"/></pattern>
+<pattern id="shade" patternUnits="userSpaceOnUse" width="5" height="5"><path d="M0 5L5 0" stroke-width=".65"/></pattern>
+<pattern id="cast" patternUnits="userSpaceOnUse" width="60" height="26"><rect width="60" height="26" fill="#efe9d9" stroke="none"/><path d="M0 0H60V26" stroke-width=".6"/><circle cx="7" cy="6" r=".8"/><circle cx="53" cy="6" r=".8"/></pattern>
+</defs>
+<rect width="1200" height="896" fill="#f3f0e5"/><rect width="1200" height="896" fill="url(#grid)"/>
+<g stroke-dasharray="14 5 1 5" stroke-width=".6"><path d="M204 350V754M389 152V700M489 219V742M769 120V567M959 177V758M79 640H1130M94 473H1111M641 197H1076M142 533H1089M276 241H1000"/></g>
+<path d="M200 639L279 626L1018 636L1026 710L613 738L310 654Z" fill="url(#cast)"/>
+<path d="M280 639V483L489 440L892 486V639Z"/>
+<path d="M280 639V504L428 481V636Z" fill="url(#cedar)"/>
+<path d="M295 636V504M329 639V504M340 639V504M428 636V492M490 633V474M498 634V476M605 634V490M611 634V490M692 636V500M701 636V501M782 637V514M838 637V514M874 636V514" stroke-width="3"/>
+<path d="M284 442V327L389 269L578 303V410Z" fill="url(#cedar)"/>
+<path d="M306 478V295L389 240L523 278V412Z" fill="url(#cast)"/>
+<path d="M306 478V295L389 240V440Z" fill="url(#shade)"/>
+<path d="M202 640V461L280 428V472L489 340L929 427V533L489 473L280 523V640Z" fill="url(#cast)"/>
+<path d="M202 640V461L280 428V472L489 340V473L280 523V640Z" fill="url(#shade)"/>
+<path d="M280 428V472M280 523L489 473L929 533M489 340V473M489 340L681 382M390 383V242" stroke-width="2.4"/>
+<path d="M547 295L769 197L959 287V480L769 440L680 458V382L578 358V304Z" fill="url(#cedar)"/>
+<path d="M769 197V440M787 243L946 310V455L787 417Z"/>
+<path d="M787 243L946 310V455L787 417Z" fill="#ebe9df"/>
+<path d="M787 243L946 310V455L898 443V327L787 288Z" fill="url(#shade)"/>
+<path d="M680 458L769 440L959 480L868 492Z" fill="url(#shade)"/>
+<path d="M565 639V569L610 564L1019 597V642M565 595L609 588L1019 614M609 564V638M716 572V639M821 580V639M916 588V639M450 691H591L611 739M452 675H577L585 691M470 659H563L574 675M172 640H1028" stroke-width="2.6"/>
+<g stroke="#a44429"><path d="M165 461V640M157 461H196M157 640H196M1030 198V640M1021 198H1039M1021 640H1039M769 160H958M770 153V174M958 153V174M203 748H958M203 737V756M958 737V756"/><path d="M670 371L633 228H516M951 458L1028 512H1115" stroke-width="1"/><circle cx="670" cy="371" r="3" fill="#a44429"/><circle cx="951" cy="458" r="3" fill="#a44429"/></g>
+<g fill="#80341c" stroke="none" font-family="monospace" font-size="15"><text x="517" y="218">01 / КЕДР</text><text x="1032" y="502">02 / СТЕКЛО</text><text x="815" y="150">К–14</text><text x="500" y="773">РЕПИНО · 420 м²</text></g></svg>
